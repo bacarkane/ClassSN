@@ -1,0 +1,25 @@
+header{
+    display: flex;
+    background: rgb(148, 148, 239) ;
+    width: 1000px;
+    height: 45px;
+    padding: 0 20px;
+    align-items: center;
+    justify-content: space-between;
+        
+    h1 {
+        .Vert {
+            color: green;
+            }
+        .Jaune{
+            color: yellow;
+            }
+        .Rouge{
+            color: red;
+            }
+        }
+
+    input[type="search"] {
+    width: 400px;
+    }
+}
